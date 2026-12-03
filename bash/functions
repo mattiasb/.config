@@ -298,6 +298,24 @@ function reuse {
     command reuse "${@}" 2> >(grep -vE '(debian_support.py|apt_pkg.init)')
 }
 
+function renovate-log {
+    local src date time
+
+    src="${1?Missing SRC}"
+
+    if [ ! -f "${src}"  ]; then
+        echo "No such file: ${src}"
+        return 2
+    fi
+
+    date='[0-9]{4}-[0-9]{2}-[0-9]{2}'
+    time='[0-9]{2}:[0-9]{2}:[0-9]{2}'
+
+    jq -r '.time + "  " + .msg' < "${src}"                                     \
+        | sed -r "s/${date}T(${time})\.[0-9]{3}Z/\1/gi"
+}
+
+
 ################################################################################
 ## File management
 
