@@ -14,3 +14,5 @@ projects:
 output:
   - path: ~/.local/state/emacs/projects.eld
     type: emacs-project
+  - path: ~/Code/github.com/mattiasb/emacs-2.0/.state/projects.eld
+    type: emacs-project
