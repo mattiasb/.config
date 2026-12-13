@@ -78,7 +78,9 @@
 /mimeapps.list
 /minimacs/tramp
 /monitors.xml
-/mozilla/
+/mozilla/extensions/
+/mozilla/firefox/
+/mozilla/profile.skel/chrome/ext/
 /nautilus/search-metadata
 /nushell/
 /org.gnome.Ptyxis/
