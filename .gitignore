@@ -1,5 +1,6 @@
 *#*
 *~
+*.bak
 /*.list
 /.gsd-keyboard.settings-ported
 /FortiClient/
