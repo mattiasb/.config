@@ -46,6 +46,7 @@
 /git/config.*
 /git/gitk
 /git/spindle
+/glab-cli/*.lock
 /glab-cli/config.yml
 /glab-cli/recover/
 /glade.conf
